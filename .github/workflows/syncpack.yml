@@ -17,6 +17,6 @@ jobs:
         run: npx syncpack fix
 
       - name: Commit and Push Changes
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "chore: syncpack auto-fix dependencies"
