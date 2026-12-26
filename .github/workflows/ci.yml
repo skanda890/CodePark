@@ -30,7 +30,7 @@ jobs:
         pr-message: 'Thank you for your pull request!'
 
     - name: Upload Tool Results To Pixeebot
-      uses: pixee/upload-tool-results-action@v2.3.0
+      uses: pixee/upload-tool-results-action@v3.0.1
 
     - name: Create Pull Request
       uses: peter-evans/create-pull-request@v8
